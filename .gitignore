@@ -1,0 +1,33 @@
+# Data files (excluded per policy)
+*.csv
+*.CSV
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Node & Build Artifacts
+node_modules/
+dist/
+build/
+.next/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+key_secrets.txt
+COMMANDS_CHEATSHEET.txt
+
+# Local Databases & OS
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
